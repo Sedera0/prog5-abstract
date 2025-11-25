@@ -13,9 +13,8 @@ public class Purchase {
         return paymentMethod.process(amount);
     }
 
-    // Nouvelle méthode pour affichage clair
     public void displayPayment() {
         PaymentResult result = processPayment();
-        System.out.println("💳 Payment Result: " + result);
+        System.out.println("Payment Result: " + result);
     }
 }
